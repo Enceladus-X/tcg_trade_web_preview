@@ -1,0 +1,6 @@
+{
+  "dataSource": "snapshot",
+  "submitOrders": false,
+  "mileageRate": 1.1,
+  "adminUrl": ""
+}
